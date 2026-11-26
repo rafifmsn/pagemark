@@ -22,10 +22,10 @@
 </p>
 
 <p align="center">
-  <a href="#how-it-works">How It Works</a> •
-  <a href="#features">Features</a> •
-  <a href="#webhook">Webhook</a> •
-  <a href="#installation--setup">Installation & Setup</a> •
+  <a href="#how-it-works">How It Works</a> &middot;
+  <a href="#features">Features</a> &middot;
+  <a href="#webhook">Webhook</a> &middot;
+  <a href="#installation--setup">Installation & Setup</a> &middot;
   <a href="#preview">Preview</a>
 </p>
 
