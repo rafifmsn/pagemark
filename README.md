@@ -1,15 +1,33 @@
-# Pagemark
+<p align="center">
+  <img src="./pagemark-thumb-1.jpg" alt="Pagemark" width="100%" />
+</p>
 
-![GitHub Release](https://img.shields.io/github/v/release/rafifmsn/pagemark)
-![Plasmo](https://img.shields.io/badge/built__with-Plasmo-blueviolet)
-![License](https://img.shields.io/github/license/rafifmsn/pagemark)
+<p align="center">
+  <a href="https://github.com/rafifmsn/pagemark/releases">
+    <img src="https://img.shields.io/github/v/release/rafifmsn/pagemark" alt="GitHub Release" />
+  </a>
+  <a href="https://github.com/rafifmsn/pagemark/blob/main/LICENSE">
+    <img src="https://img.shields.io/github/license/rafifmsn/pagemark" alt="License" />
+  </a>
+  <a href="https://chromewebstore.google.com/detail/dpnfgohhgehakmknbnpgojaalglhaeej">
+    <img src="https://img.shields.io/badge/Chrome-Web_Store-4285F4?logo=google-chrome&logoColor=white" alt="Chrome Web Store" />
+  </a>
+  <a href="https://addons.mozilla.org/firefox/addon/pagemark">
+    <img src="https://img.shields.io/badge/Firefox-Add--ons-FF7100?logo=firefox-browser&logoColor=white" alt="Firefox Add-ons" />
+  </a>
+</p>
 
-[![Get it from the Chrome Web Store](https://img.shields.io/badge/Chrome_Web_Store-Download-4285F4?style=for-the-badge&logo=google-chrome&logoColor=white)](https://chromewebstore.google.com/detail/dpnfgohhgehakmknbnpgojaalglhaeej)
-[![Get it from Firefox Add-ons](https://img.shields.io/badge/Firefox_Add--ons-Download-FF7100?style=for-the-badge&logo=firefox-browser&logoColor=white)](https://addons.mozilla.org/firefox/addon/pagemark)
+<p align="center">
+  A modern web extension designed for researchers, developers, and AI engineers. It extracts the core content of any webpage and converts it into structured, optimized Markdown, perfect for feeding directly into LLMs (like GPT, Claude, Gemini) or storing in your personal knowledge base.
+</p>
 
-![pagemark-1](./pagemark-thumb-1.jpg)
-
-Pagemark is a modern web extension designed for researchers, developers, and AI engineers. It extracts the core content of any webpage and converts it into structured, optimized Markdown, perfect for feeding directly into LLMs (like GPT, Claude, Gemini) or storing in your personal knowledge base.
+<p align="center">
+  <a href="#how-it-works">How It Works</a> •
+  <a href="#features">Features</a> •
+  <a href="#webhook">Webhook</a> •
+  <a href="#installation--setup">Installation & Setup</a> •
+  <a href="#preview">Preview</a>
+</p>
 
 ## How It Works
 
@@ -42,7 +60,7 @@ Pagemark is a modern web extension designed for researchers, developers, and AI 
 - **Custom Webhook Integration**: A settings field where users can input their target endpoint URL and custom key-value headers (for API token auth). The POST fetch request is executed securely inside the background service worker context (`background.ts`), protecting keys from site XSS sniffing. Enforces HTTPS transport. See [System Architecture & Webhook Security](docs/architecture.md) for details.
 - **Smart Auto-Copy**: Automatically copies converted markdown to the clipboard upon switching active tabs (backed by cross-context delegation for Firefox stability), complete with customizable site whitelisting (e.g., `*.google.com`, `localhost:3000`) to disable execution on specific hosts.
 
-## Webhook Integration
+## Webhook
 
 Pagemark allows you to send the converted markdown and its metadata directly to any custom endpoint (e.g., your personal server, database, or automation tools like N8N, Zapier, or a custom webhook receiver).
 
@@ -134,8 +152,6 @@ npm run build:firefox
 
 The production output will be generated inside the **`pagemark-extension/build/chrome-mv3-prod`** and **`pagemark-extension/build/firefox-mv3-prod`** folders, ready to be packaged or loaded unpacked for daily use.
 
-![pagemark-2](./pagemark-thumb-2.jpg)
-
 ### 4. Load the Extension in Your Browser
 
 #### Chrome / Chromium (Chrome, Brave, Edge, Opera)
@@ -152,6 +168,7 @@ The production output will be generated inside the **`pagemark-extension/build/c
 3. Click the **"Load Temporary Add-on..."** button.
 4. Select the **`manifest.json`** inside the **`pagemark-extension/build/firefox-mv3-dev`** folder.
 
-## License
+## Preview
 
-Distributed under the MIT License. See [LICENSE](LICENSE) for more details.
+![pagemark-1](./pagemark-thumb-2.jpg)
+![pagemark-2](./pagemark-thumb-3.jpg)
