@@ -97,18 +97,18 @@ To test the webhook feature locally, you can use the built-in test server:
    ```
    This starts a local HTTP server at `http://localhost:8080` that logs incoming payloads.
 
-2. Open the Pagemark settings (gear icon) in the browser sidebar.
-3. Configure the following values:
-   - **Webhook URL**: `http://localhost:8080`
-   - **Headers**:
-     - Key: `Authorization`
+2. Open **Settings & Filters** (sliders icon) in the browser sidebar.
+3. Configure the following values under **Automation & Webhook**:
+   - **Webhook Target URL**: `http://localhost:8080`
+   - **Custom Headers**:
+     - Header: `Authorization`
      - Value: `Bearer token123`
-4. Click **Save Settings** and click **Send Webhook** on any converted page. The test server will print the metadata and markdown preview in your terminal and respond with:
+4. Settings auto-save immediately. Return to the main view and click **Webhook** on any converted page. The test server will print the metadata and markdown preview in your terminal and respond with:
    ```json
    { "success": true, "message": "Webhook received successfully!" }
    ```
 
-*Tip: You can also toggle **Auto-send Webhook** in the settings under **Automation** to automatically dispatch the payload as soon as any page is converted.*
+*Tip: You can also toggle **Auto-send Webhook** under **Automation & Webhook** to automatically dispatch the payload as soon as any page is converted.*
 
 ## Installation & Setup
 

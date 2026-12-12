@@ -71,6 +71,12 @@ Run the automated test suite to verify parser, formatting, and URL logic:
 npm run test
 ```
 
+### Extension E2E Tests
+After building the Chrome target, run the headless Playwright E2E suite to verify the side panel UI, settings switches, and history/queue flows:
+```bash
+npm run build:chrome && npm run test:e2e
+```
+
 ### Build Verification
 Always run build tasks for both targets to confirm there are no bundler or TypeScript type errors:
 ```bash
