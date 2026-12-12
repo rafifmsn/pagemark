@@ -28,12 +28,13 @@
     "package": "plasmo package",
     "build:all": "npm run build:chrome && npm run build:firefox",
     "test": "node --experimental-strip-types --test test.ts",
+    "test:e2e": "node --test e2e.mjs",
     "webhook-test": "node test_server.js"
   },
   "dependencies": {
+    "@fontsource-variable/instrument-sans": "^5.3.1",
     "defuddle": "^0.13.0",
     "defuddle-js": "^0.1.0",
-    "lucide-react": "^1.28.0",
     "markdown-to-jsx": "^9.7.15",
     "plasmo": "0.90.5",
     "react": "18.2.0",
@@ -57,6 +58,7 @@
     "@types/react": "18.2.48",
     "@types/react-dom": "18.2.18",
     "autoprefixer": "^10.5.0",
+    "playwright-core": "^1.66.0",
     "postcss": "^8.5.10",
     "prettier": "3.2.4",
     "tailwindcss": "3",

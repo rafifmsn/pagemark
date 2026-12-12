@@ -25,33 +25,33 @@ export function ConfirmDialog({
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center bg-black/70 backdrop-blur-sm p-4"
+      className="fixed inset-0 z-50 flex items-center justify-center bg-black/75 backdrop-blur-sm p-4"
       role="dialog"
       aria-modal="true"
       aria-labelledby="pm-confirm-title">
-      <div className="w-full max-w-xs rounded-xl border border-zinc-800 bg-zinc-900 p-4 shadow-2xl">
+      <div className="w-full max-w-xs rounded-xl border border-input bg-popover p-4 shadow-2xl">
         <h3
           id="pm-confirm-title"
-          className="text-xs font-semibold text-zinc-100 mb-1.5">
+          className="text-xs font-semibold text-foreground mb-1.5">
           {title}
         </h3>
-        <p className="text-[11px] text-zinc-400 leading-relaxed mb-4">
+        <p className="text-[11px] text-muted-foreground leading-relaxed mb-4">
           {message}
         </p>
         <div className="flex items-center justify-end gap-2">
           <button
             type="button"
             onClick={onCancel}
-            className="px-3 py-1.5 text-[11px] font-medium rounded-lg bg-zinc-800 hover:bg-zinc-700 text-zinc-200 transition-colors">
+            className="px-3 py-1.5 text-[11px] font-medium rounded-lg bg-secondary hover:bg-accent border border-border text-foreground transition-colors">
             {cancelLabel}
           </button>
           <button
             type="button"
             onClick={onConfirm}
-            className={`px-3 py-1.5 text-[11px] font-medium rounded-lg text-white transition-colors ${
+            className={`px-3 py-1.5 text-[11px] font-medium rounded-lg border transition-colors ${
               destructive
-                ? "bg-red-600 hover:bg-red-500"
-                : "bg-slate-600 hover:bg-slate-500"
+                ? "bg-error/20 hover:bg-error/30 border-error/40 text-error"
+                : "bg-accent hover:bg-outline/40 border-white/15 text-foreground"
             }`}>
             {confirmLabel}
           </button>
