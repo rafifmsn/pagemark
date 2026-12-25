@@ -11,6 +11,8 @@
     --card-foreground: oklch(0.96 0 0);
     --popover: oklch(0.195 0 0);
     --popover-foreground: oklch(0.96 0 0);
+    --primary: oklch(0.9 0 0);
+    --primary-foreground: oklch(0.125 0 0);
     --secondary: oklch(0.22 0 0);
     --secondary-foreground: oklch(0.96 0 0);
     --muted: oklch(0.21 0 0);
@@ -48,6 +50,11 @@
 
   button:disabled {
     cursor: not-allowed;
+  }
+
+  ::selection {
+    background: color-mix(in oklch, var(--primary) 22%, transparent);
+    color: var(--foreground);
   }
 
   ::-webkit-scrollbar {

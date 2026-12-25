@@ -48,10 +48,10 @@ export function ConfirmDialog({
           <button
             type="button"
             onClick={onConfirm}
-            className={`px-3 py-1.5 text-[11px] font-medium rounded-lg border transition-colors ${
+            className={`px-3 py-1.5 text-[11px] rounded-lg border transition-colors ${
               destructive
-                ? "bg-error/20 hover:bg-error/30 border-error/40 text-error"
-                : "bg-accent hover:bg-outline/40 border-white/15 text-foreground"
+                ? "font-medium bg-error/20 hover:bg-error/30 border-error/40 text-error"
+                : "font-semibold bg-primary hover:bg-primary/90 border-primary text-primary-foreground"
             }`}>
             {confirmLabel}
           </button>

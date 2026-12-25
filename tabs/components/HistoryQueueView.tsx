@@ -124,7 +124,7 @@ export function HistoryQueueView({
           <button
             type="submit"
             disabled={adding || !urlInput.trim()}
-            className="inline-flex items-center gap-1 px-2.5 py-1.5 text-[11px] font-medium rounded-lg bg-accent hover:bg-outline/40 border border-white/15 disabled:opacity-40 text-foreground transition-colors shrink-0">
+            className="inline-flex items-center gap-1 px-2.5 py-1.5 text-[11px] font-semibold rounded-lg bg-primary hover:bg-primary/90 border border-primary disabled:opacity-40 text-primary-foreground transition-colors shrink-0">
             <RiAddLine className="w-3.5 h-3.5" />
             Add
           </button>
