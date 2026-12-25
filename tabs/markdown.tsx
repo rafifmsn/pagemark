@@ -450,9 +450,9 @@ export default function MarkdownPage() {
           <button
             type="button"
             onClick={handleCopy}
-            className="flex-1 inline-flex items-center justify-center gap-1.5 px-2.5 py-1.5 text-[11px] rounded-lg bg-accent hover:bg-outline/40 border border-white/15 text-foreground font-medium transition-all duration-150 active:scale-[0.98] outline-none">
+            className="flex-1 inline-flex items-center justify-center gap-1.5 px-2.5 py-1.5 text-[11px] rounded-lg bg-primary hover:bg-primary/90 border border-primary text-primary-foreground font-semibold transition-all duration-150 active:scale-[0.98] outline-none">
             {copiedIcon === "markdown" ? (
-              <RiCheckLine className="w-3.5 h-3.5 text-success" />
+              <RiCheckLine className="w-3.5 h-3.5 text-primary-foreground" />
             ) : (
               <RiFileCopyLine className="w-3.5 h-3.5" />
             )}
@@ -638,7 +638,7 @@ export default function MarkdownPage() {
             <button
               type="button"
               onClick={requestHostPermission}
-              className="px-4 py-2 bg-accent hover:bg-outline/40 border border-white/15 text-foreground rounded-lg text-xs font-semibold active:scale-[0.98] transition-all duration-150">
+              className="px-4 py-2 bg-primary hover:bg-primary/90 border border-primary text-primary-foreground rounded-lg text-xs font-semibold active:scale-[0.98] transition-all duration-150">
               Grant Access
             </button>
           </div>
@@ -648,7 +648,7 @@ export default function MarkdownPage() {
               value={markdown}
               spellCheck={false}
               onChange={(e) => setMarkdown(e.target.value)}
-              className="flex-1 w-full p-3 bg-transparent outline-none text-[12px] font-mono text-foreground/90 leading-relaxed resize-none selection:bg-foreground/20 placeholder:text-muted-foreground/50 overflow-y-auto"
+              className="flex-1 w-full p-3 bg-transparent outline-none text-[12px] font-mono text-foreground/90 leading-relaxed resize-none placeholder:text-muted-foreground/50 overflow-y-auto"
               placeholder="Paste or write markdown here..."
             />
           </div>

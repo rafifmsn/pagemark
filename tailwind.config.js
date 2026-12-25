@@ -30,6 +30,10 @@ module.exports = {
           DEFAULT: token("popover"),
           foreground: token("popover-foreground")
         },
+        primary: {
+          DEFAULT: token("primary"),
+          foreground: token("primary-foreground")
+        },
         secondary: {
           DEFAULT: token("secondary"),
           foreground: token("secondary-foreground")

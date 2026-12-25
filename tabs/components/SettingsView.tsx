@@ -47,14 +47,14 @@ function SwitchRow({ icon, label, checked, onChange }: SwitchRowProps) {
       <span
         className={`relative inline-flex shrink-0 items-center rounded-full border transition-colors ${
           checked
-            ? "bg-outline/60 border-white/25"
+            ? "bg-primary border-primary"
             : "bg-background border-input"
         }`}
         style={{ height: "18px", width: "32px" }}>
         <span
           className={`inline-block h-3.5 w-3.5 rounded-full transition-transform ${
             checked
-              ? "translate-x-[15px] bg-foreground"
+              ? "translate-x-[15px] bg-primary-foreground"
               : "translate-x-[2px] bg-muted-foreground/80"
           }`}
         />
